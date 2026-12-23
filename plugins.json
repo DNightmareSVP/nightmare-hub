@@ -4,6 +4,13 @@
     "url": "https://github.com/DNightmareSVP/nightmare-hub/releases/download/hub-v1.5.0/NightmareHub.exe",
     "version": "1.5.0"
   },
+  "look": {
+    "accent": "#80B9FF",
+    "background": "#17171A",
+    "links": [],
+    "message": "",
+    "name": ""
+  },
   "plugins": [
     {
       "description": "An empty test plugin. It does nothing.",
