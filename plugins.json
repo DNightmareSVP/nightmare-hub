@@ -1,8 +1,8 @@
 {
   "hub": {
-    "sha256": "fd826cd71ef7ff3113c01f2cb8cd23975992b6c0b9540f30d8c257fb4522999d",
-    "url": "https://github.com/DNightmareSVP/nightmare-hub/releases/download/hub-v1.2.0/NightmareHub.exe",
-    "version": "1.2.0"
+    "sha256": "392a2ba5795cc1749d12a66d285c05836766edd4ac10e2a318a41f882c803ddd",
+    "url": "https://github.com/DNightmareSVP/nightmare-hub/releases/download/hub-v1.5.0/NightmareHub.exe",
+    "version": "1.5.0"
   },
   "plugins": [
     {
