@@ -4,5 +4,17 @@
     "url": "https://github.com/DNightmareSVP/nightmare-hub/releases/download/hub-v1.2.0/NightmareHub.exe",
     "version": "1.2.0"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "description": "An empty test plugin. It does nothing.",
+      "id": "hub-test",
+      "minVegas": 2026,
+      "name": "Hub Test",
+      "notes": "",
+      "sha256": "95f24242deefe19e9628948ab2b4bbb11fd239704d87c552a420e6bb63515f5b",
+      "type": "extension",
+      "url": "https://github.com/DNightmareSVP/nightmare-hub/releases/download/hub-test-v1.0.0/hub-test.zip",
+      "version": "1.0.0"
+    }
+  ]
 }
